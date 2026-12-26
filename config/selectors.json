@@ -1,8 +1,8 @@
 {
-  "version": 6,
+  "version": 4,
   "_note": "Shortcodes come from the URL and the reel container is found structurally, so only the feed root and video need selectors. hide_selectors are still unverified placeholders.",
   "feed_root": "main[role='main']",
-  "video": "video[[",
+  "video": "video",
   "_caption_note": "Caption text elements inside a reel page. Instagram renders a hidden full-text copy (span[dir=auto]) and the visible truncated one (div[dir=auto]) inside one div[role=button]; captions.js picks the visible caption out of the matches. Checked on device 2026-12-16.",
   "caption": "[dir='auto']",
   "_hide_note": "Kept narrow on purpose: a bare div[role='dialog'] would also hide the login and challenge dialogs.",

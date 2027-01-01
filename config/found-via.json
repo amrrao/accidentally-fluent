@@ -1,6 +1,8 @@
 {
   "choices": [
     {"id": "instagram", "label": "Instagram"},
+    {"id": "tiktok", "label": "TikTok"},
+    {"id": "youtube", "label": "YouTube"},
     {"id": "app_store_search", "label": "App Store search"},
     {"id": "friend", "label": "Friend"},
     {"id": "other", "label": "Other"}
